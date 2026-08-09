@@ -8,8 +8,4 @@
  - HTML5 & CSS3 (Responsive Layouts, Flexbox, Grid)
  - JavaScript (Core concepts, DOM manipulation)
  - Git & GitHub (Version control and teamwork)
-📫 Connect With Me
- - Email: yarikmarushchak11.08.09@gmail.com.
- - Telegram: @yfsja7777.
- - Instagram: __m.yaroslav.
 ⚡ "The best way to learn is to build!"
