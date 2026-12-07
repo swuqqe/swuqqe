@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Yaroslav Marushchak!<br><br>🎓 **About Me**<br>- 🏫 Software Engineering Student @ SUTE, Kyiv<br>- 🚀 IT Beginner focused on Backend Development with C#<br>- 💡 Passionate about writing clean, efficient, and well-structured code<br>- 🎯 Goal: Build practical projects, master new technologies, and grow as a developer<br><br>🛠️ **Currently Learning**<br>- 🟣 C# & .NET<br>- 🌱 Backend basics (APIs, data handling)<br>- 🔧 Git & GitHub
+I'm Yaroslav Marushchak!<br><br>🎓 **About Me**<br>- 🏫 Software Engineering Student @ SUTE, Kyiv<br>- 🚀 Backend Development C#<br>- 💡 Passionate about writing clean, efficient, and well-structured code<br>- 🎯 Goal: Build practical projects, master new technologies, and grow as a developer<br><br>🛠️ **Currently Learning**<br>- 🟣 C# & .NET<br>- 🌱 Backend basics (APIs, data handling)<br>- 🔧 Git & GitHub
 
 
 ## 🌐 Socials:
