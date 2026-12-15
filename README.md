@@ -72,7 +72,7 @@ I'm a full-stack developer and a Software Engineering student at SUTE (Kyiv). By
 <br clear="both">
 
 <div align="center">
-  <img src="https://cdn.simpleicons.org/csharp/111/fff" height="40" alt="C#"/>
+  <img src="https://api.iconify.design/simple-icons/csharp.svg?color=%23fff" height="40" alt="C#"/>
   <img width="12"/>
   <img src="https://cdn.simpleicons.org/dotnet/111/fff" height="40" alt=".NET"/>
   <img width="12"/>
@@ -80,7 +80,7 @@ I'm a full-stack developer and a Software Engineering student at SUTE (Kyiv). By
   <img width="12"/>
   <img src="https://cdn.simpleicons.org/html5/111/fff" height="40" alt="HTML5"/>
   <img width="12"/>
-  <img src="https://cdn.simpleicons.org/css3/111/fff" height="40" alt="CSS3"/>
+  <img src="https://api.iconify.design/simple-icons/css.svg?color=%23fff" height="40" alt="CSS3"/>
   <img width="12"/>
   <img src="https://cdn.simpleicons.org/react/111/fff" height="40" alt="React"/>
   <img width="12"/>
@@ -98,7 +98,7 @@ I'm a full-stack developer and a Software Engineering student at SUTE (Kyiv). By
   <img width="12"/>
   <img src="https://cdn.simpleicons.org/gnubash/111/fff" height="40" alt="Bash"/>
   <img width="12"/>
-  <img src="https://cdn.simpleicons.org/visualstudiocode/111/fff" height="40" alt="VS Code"/>
+  <img src="https://api.iconify.design/simple-icons/visualstudiocode.svg?color=%23fff" height="40" alt="VS Code"/>
   <img width="12"/>
   <img src="https://cdn.simpleicons.org/notion/111/fff" height="40" alt="Notion"/>
   <img width="12"/>
@@ -108,7 +108,7 @@ I'm a full-stack developer and a Software Engineering student at SUTE (Kyiv). By
   <img width="12"/>
   <img src="https://cdn.simpleicons.org/github/111/fff" height="40" alt="GitHub"/>
   <img width="12"/>
-  <img src="https://cdn.simpleicons.org/linkedin/111/fff" height="40" alt="LinkedIn"/>
+  <img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%23fff" height="40" alt="LinkedIn"/>
 </div>
 
 ## Connect
