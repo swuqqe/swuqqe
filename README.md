@@ -49,9 +49,7 @@ I'm a full-stack developer and a Software Engineering student at SUTE (Kyiv). By
       </td>
     </tr>
     <tr>
- <td valign="middle" align="left">
-  <img src="https://api.iconify.design/simple-icons/github.svg?color=%23fff" alt="GitHub" width="32" height="32">&nbsp;<strong><a href="https://allabevz.com.ua/">BEVZ&nbsp;Cosmetics</a></strong>
-</td>
+ <td width="200" valign="middle" align="left"><img src="https://api.iconify.design/simple-icons/github.svg?color=%23fff" alt="GitHub" width="24" height="24" align="absmiddle">&nbsp;<strong><a href="https://allabevz.com.ua/">BEVZ&nbsp;Cosmetics</a></strong></td>
       <td valign="middle">Online beauty store for hair care, skincare and fragrances, with a product catalog, shopping cart and personal consultations.</td>
     </tr>
     <tr>
