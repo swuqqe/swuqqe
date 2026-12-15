@@ -40,7 +40,7 @@ I'm a full-stack developer and a Software Engineering student at SUTE (Kyiv). By
     <tr>
       <td valign="middle">
         <img src="https://github.githubassets.com/images/icons/emoji/octocat.png?v8" alt="GitHub" width="20">
-        <strong><a href="https://yannxsportfolio.vercel.app/">YANNXS.PORTFOLIO</a></strong>
+        <strong><a href="https://yannxsportfolio.vercel.app/">Portfolio</a></strong>
       </td>
       <td valign="middle">Interactive 8-bit portfolio of Yaroslav Marushchak, full-stack developer and founder of Ayform Studio.</td>
       <td rowspan="4" align="center" valign="middle">
@@ -50,21 +50,21 @@ I'm a full-stack developer and a Software Engineering student at SUTE (Kyiv). By
     <tr>
       <td valign="middle">
         <img src="https://github.githubassets.com/images/icons/emoji/octocat.png?v8" alt="GitHub" width="20">
-        <strong><a href="https://allabevz.com.ua/">BEVZ COSMETICS</a></strong>
+        <strong><a href="https://allabevz.com.ua/">BEVZ Cosmetics</a></strong>
       </td>
       <td valign="middle">Online beauty store for hair care, skincare and fragrances, with a product catalog, shopping cart and personal consultations.</td>
     </tr>
     <tr>
       <td valign="middle">
         <img src="https://github.githubassets.com/images/icons/emoji/octocat.png?v8" alt="GitHub" width="20">
-        <strong><a href="https://ayformstudio.vercel.app/en/">AYFORM STUDIO</a></strong>
+        <strong><a href="https://ayformstudio.vercel.app/en/">Ayform Studio</a></strong>
       </td>
       <td valign="middle">Digital studio creating websites, web apps, Telegram bots, automations, CRM systems and UI/UX designs.</td>
     </tr>
     <tr>
       <td valign="middle">
         <img src="https://github.githubassets.com/images/icons/emoji/octocat.png?v8" alt="GitHub" width="20">
-        <strong><a href="https://ayparser.netlify.app/">AYPARSER</a></strong>
+        <strong><a href="https://ayparser.netlify.app/">AyParser</a></strong>
       </td>
       <td valign="middle">Private bilingual lead-finding dashboard for discovering local businesses without websites and tracking offers.</td>
     </tr>
