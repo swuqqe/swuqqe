@@ -31,34 +31,45 @@ I'm a full-stack developer and a Software Engineering student at SUTE (Kyiv). By
 
 <br/>
 
-## Top Projects (built to avoid manual labor)
+<h2 align="center">Top Projects (built to avoid manual labor)</h2>
 
-<hr/>
+<hr>
 
 <table>
-<tr>
-<td>
-
-<a href="https://allabevz.com.ua"><img src="https://img.shields.io/badge/BEVZ_COSMETICS-0d1117?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="BEVZ"/></a>
-Client website with a full admin panel, because clients love editing things themselves.
-
-<a href="https://ayformstudio.netlify.app"><img src="https://img.shields.io/badge/AYFORM_STUDIO-0d1117?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Ayform"/></a>
-Studio site with client orders, staff logins and a CRM, because spreadsheets are not a backend.
-
-<img src="https://img.shields.io/badge/ROTTOR_MOTO-0d1117?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Rottor"/>
-3D, scroll-driven website for a motorcycle manufacturer. Currently in progress.
-
-<img src="https://img.shields.io/badge/MEDCENTER-0d1117?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="MedCenter"/>
-Hospital website on ASP.NET Core Razor Pages, because every dev needs a patient project.
-
-</td>
-<td width="25%" align="center">
-<img src="./assets/laptop.png" width="200" alt="laptop"/>
-</td>
-</tr>
+  <tbody>
+    <tr>
+      <td valign="middle">
+        <img src="https://github.githubassets.com/images/icons/emoji/octocat.png?v8" alt="GitHub" width="20">
+        <strong><a href="https://yannxsportfolio.vercel.app/">YANNXS.PORTFOLIO</a></strong>
+      </td>
+      <td valign="middle">Interactive 8-bit portfolio of Yaroslav Marushchak, full-stack developer and founder of Ayform Studio.</td>
+      <td rowspan="4" align="center" valign="middle">
+        <img src="laptop.png" alt="Laptop" width="300">
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="https://github.githubassets.com/images/icons/emoji/octocat.png?v8" alt="GitHub" width="20">
+        <strong><a href="https://allabevz.com.ua/">BEVZ COSMETICS</a></strong>
+      </td>
+      <td valign="middle">Online beauty store for hair care, skincare and fragrances, with a product catalog, shopping cart and personal consultations.</td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="https://github.githubassets.com/images/icons/emoji/octocat.png?v8" alt="GitHub" width="20">
+        <strong><a href="https://ayformstudio.vercel.app/en/">AYFORM STUDIO</a></strong>
+      </td>
+      <td valign="middle">Digital studio creating websites, web apps, Telegram bots, automations, CRM systems and UI/UX designs.</td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="https://github.githubassets.com/images/icons/emoji/octocat.png?v8" alt="GitHub" width="20">
+        <strong><a href="https://ayparser.netlify.app/">AYPARSER</a></strong>
+      </td>
+      <td valign="middle">Private bilingual lead-finding dashboard for discovering local businesses without websites and tracking offers.</td>
+    </tr>
+  </tbody>
 </table>
-
-<br/>
 
 ## Tech Stack
 
