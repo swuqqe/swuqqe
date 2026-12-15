@@ -86,8 +86,7 @@ I'm a full-stack developer and a Software Engineering student at SUTE (Kyiv). By
 <div align="center">
   <img src="https://api.iconify.design/simple-icons/csharp.svg?color=%23fff&amp;height=48" height="48" alt="C#"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/dotnet/111/fff?viewbox=auto&amp;size=48" height="48" alt=".NET"/>
-  &nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/dotnet/111/fff?size=48" height="48" alt=".NET"/>
   <img src="https://cdn.simpleicons.org/javascript/111/fff?viewbox=auto&amp;size=48" height="48" alt="JavaScript"/>
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/html5/111/fff?viewbox=auto&amp;size=48" height="48" alt="HTML5"/>
