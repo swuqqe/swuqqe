@@ -84,43 +84,43 @@ I'm a full-stack developer and a Software Engineering student at SUTE (Kyiv). By
 <br clear="both">
 
 <div align="center">
-  <img src="https://api.iconify.design/simple-icons/csharp.svg?color=%23fff" height="64" alt="C#"/>
-  <img width="12"/>
-  <img src="https://cdn.simpleicons.org/dotnet/111/fff" height="40" alt=".NET"/>
-  <img width="12"/>
-  <img src="https://cdn.simpleicons.org/javascript/111/fff" height="40" alt="JavaScript"/>
-  <img width="12"/>
-  <img src="https://cdn.simpleicons.org/html5/111/fff" height="40" alt="HTML5"/>
-  <img width="12"/>
-  <img src="https://api.iconify.design/simple-icons/css.svg?color=%23fff" height="64" alt="CSS3"/>
-  <img width="12"/>
-  <img src="https://cdn.simpleicons.org/react/111/fff" height="40" alt="React"/>
-  <img width="12"/>
-  <img src="https://cdn.simpleicons.org/tailwindcss/111/fff" height="40" alt="Tailwind CSS"/>
-  <img width="12"/>
-  <img src="https://cdn.simpleicons.org/mysql/111/fff" height="40" alt="MySQL"/>
-  <img width="12"/>
-  <img src="https://cdn.simpleicons.org/supabase/111/fff" height="40" alt="Supabase"/>
-  <img width="12"/>
-  <img src="https://cdn.simpleicons.org/sqlite/111/fff" height="40" alt="SQLite"/>
-  <img width="12"/>
-  <img src="https://cdn.simpleicons.org/figma/111/fff" height="40" alt="Figma"/>
-  <img width="12"/>
-  <img src="https://cdn.simpleicons.org/docker/111/fff" height="40" alt="Docker"/>
-  <img width="12"/>
-  <img src="https://cdn.simpleicons.org/gnubash/111/fff" height="40" alt="Bash"/>
-  <img width="12"/>
-  <img src="https://api.iconify.design/simple-icons/visualstudiocode.svg?color=%23fff" height="64" alt="VS Code"/>
-  <img width="12"/>
-  <img src="https://cdn.simpleicons.org/notion/111/fff" height="40" alt="Notion"/>
-  <img width="12"/>
-  <img src="https://cdn.simpleicons.org/vercel/111/fff" height="40" alt="Vercel"/>
-  <img width="12"/>
-  <img src="https://cdn.simpleicons.org/git/111/fff" height="40" alt="Git"/>
-  <img width="12"/>
-  <img src="https://cdn.simpleicons.org/github/111/fff" height="40" alt="GitHub"/>
-  <img width="12"/>
-  <img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%23fff" height="64" alt="LinkedIn"/>
+  <img src="https://api.iconify.design/simple-icons/csharp.svg?color=%23fff&amp;height=48" height="48" alt="C#"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/dotnet/111/fff?viewbox=auto&amp;size=48" height="48" alt=".NET"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript/111/fff?viewbox=auto&amp;size=48" height="48" alt="JavaScript"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/html5/111/fff?viewbox=auto&amp;size=48" height="48" alt="HTML5"/>
+  &nbsp;&nbsp;
+  <img src="https://api.iconify.design/simple-icons/css.svg?color=%23fff&amp;height=48" height="48" alt="CSS3"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/react/111/fff?viewbox=auto&amp;size=48" height="48" alt="React"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/tailwindcss/111/fff?viewbox=auto&amp;size=48" height="48" alt="Tailwind CSS"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mysql/111/fff?viewbox=auto&amp;size=48" height="48" alt="MySQL"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/supabase/111/fff?viewbox=auto&amp;size=48" height="48" alt="Supabase"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/sqlite/111/fff?viewbox=auto&amp;size=48" height="48" alt="SQLite"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/figma/111/fff?viewbox=auto&amp;size=48" height="48" alt="Figma"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker/111/fff?viewbox=auto&amp;size=48" height="48" alt="Docker"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/gnubash/111/fff?viewbox=auto&amp;size=48" height="48" alt="Bash"/>
+  &nbsp;&nbsp;
+  <img src="https://api.iconify.design/simple-icons/visualstudiocode.svg?color=%23fff&amp;height=48" height="48" alt="VS Code"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/notion/111/fff?viewbox=auto&amp;size=48" height="48" alt="Notion"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/vercel/111/fff?viewbox=auto&amp;size=48" height="48" alt="Vercel"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/111/fff?viewbox=auto&amp;size=48" height="48" alt="Git"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github/111/fff?viewbox=auto&amp;size=48" height="48" alt="GitHub"/>
+  &nbsp;&nbsp;
+  <img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%23fff&amp;height=48" height="48" alt="LinkedIn"/>
 </div>
 
 ## Connect
