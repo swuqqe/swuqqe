@@ -1,15 +1,136 @@
-# 💫 About Me:
-I'm Yaroslav Marushchak!<br><br>🎓 **About Me**<br>- 🏫 Software Engineering Student @ SUTE, Kyiv<br>- 🚀 Backend Development C#<br>- 💡 Passionate about writing clean, efficient, and well-structured code<br>- 🎯 Goal: Build practical projects, master new technologies, and grow as a developer<br><br>🛠️ **Currently Learning**<br>- 🟣 C# & .NET<br>- 🌱 Backend basics (APIs, data handling)<br>- 🔧 Git & GitHub
+<div align="center">
 
+<img src="./assets/banner.png" alt="Yannxs" width="100%"/>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/__m.yaroslav) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yaroslav-marushchak) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yarikmarushchak11.08.09@gmail.com) 
+<br/>
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=flat&logo=.net&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Krita](https://img.shields.io/badge/Krita-203759?style=flat&logo=krita&logoColor=EEF37B) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=flat&logo=gitlab&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=flat&logo=Trello&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=swuqqe&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=swuqqe&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=swuqqe&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<img src="https://komarev.com/ghpvc/?username=swuqqe&style=for-the-badge&label=VIEWS&color=161b22&labelColor=0d1117" alt="views"/>
+<img src="https://img.shields.io/github/followers/swuqqe?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=161b22" alt="followers"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/swuqqe&query=$.public_repos&label=REPOS&style=for-the-badge&labelColor=0d1117&color=161b22" alt="repos"/>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<br/><br/>
+
+## Know About Me
+
+<hr/>
+
+<table>
+<tr>
+<td width="30%" align="center">
+<img src="./assets/brain.png" width="220" alt="brain"/>
+</td>
+<td>
+
+### Hey there! I'm Yaroslav
+
+I'm a full-stack developer and a Software Engineering student at SUTE (Kyiv). By day, I attend lectures and pretend I'm not thinking about side projects. By night, I ship websites for real clients with my studio, **Ayform Studio**. I write C# / .NET, obsess over clean dark UIs, and when I'm not coding, I'm babysitting a Minecraft server for my friends.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## Top Projects (built to avoid manual labor)
+
+<hr/>
+
+<table>
+<tr>
+<td>
+
+<a href="https://allabevz.com.ua"><img src="https://img.shields.io/badge/BEVZ_COSMETICS-0d1117?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="BEVZ"/></a>
+Client website with a full admin panel, because clients love editing things themselves.
+
+<a href="https://ayformstudio.netlify.app"><img src="https://img.shields.io/badge/AYFORM_STUDIO-0d1117?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Ayform"/></a>
+Studio site with client orders, staff logins and a CRM, because spreadsheets are not a backend.
+
+<img src="https://img.shields.io/badge/ROTTOR_MOTO-0d1117?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Rottor"/>
+3D, scroll-driven website for a motorcycle manufacturer. Currently in progress.
+
+<img src="https://img.shields.io/badge/MEDCENTER-0d1117?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="MedCenter"/>
+Hospital website on ASP.NET Core Razor Pages, because every dev needs a patient project.
+
+</td>
+<td width="25%" align="center">
+<img src="./assets/laptop.png" width="200" alt="laptop"/>
+</td>
+</tr>
+</table>
+
+<br/>
+
+## Tech Stack
+
+<hr/>
+
+<br clear="both">
+
+<div data-importer="techs" align="center">
+  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=dotnet" height="40" alt="dot-net logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=supabase" height="40" alt="supabase logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=sqlite" height="40" alt="sqlite logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=figma" height="40" alt="figma logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=bash" height="40" alt="bash logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=notion" height="40" alt="notion logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=vercel" height="40" alt="vercel logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="linkedin logo"  />
+</div>
+
+## Connect
+
+<hr/>
+
+<a href="https://github.com/swuqqe"><img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://t.me/yannxss"><img src="https://img.shields.io/badge/TELEGRAM-0d1117?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+<a href="https://instagram.com/yanx.dev"><img src="https://img.shields.io/badge/INSTAGRAM-0d1117?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="mailto:yarikmarushchak11.08.09@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
+<br/><br/>
+
+</div>
+
+> Code is never finished. It only becomes slightly less terrible over time.
+
+> Every commit I make is a small apology to my future self. One day I'll return to this codebase, look at the spaghetti I've written, and wonder who let me near a keyboard.
+
+<br/>
+
+<div align="center">
+
+## Contribution
+
+<hr/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=swuqqe&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true&custom_title=Yaroslav's%20Contribution%20Graph" width="100%" alt="contribution graph"/>
+
+</div>
