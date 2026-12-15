@@ -112,8 +112,8 @@ Hospital website on ASP.NET Core Razor Pages, because every dev needs a patient 
 
 <a href="https://github.com/swuqqe"><img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://t.me/yannxss"><img src="https://img.shields.io/badge/TELEGRAM-0d1117?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-<a href="https://instagram.com/yanx.dev"><img src="https://img.shields.io/badge/INSTAGRAM-0d1117?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="mailto:yarikmarushchak11.08.09@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://instagram.com/__m.yaroslav"><img src="https://img.shields.io/badge/INSTAGRAM-0d1117?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="mailto:yannxs.dev@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
 
@@ -126,11 +126,3 @@ Hospital website on ASP.NET Core Razor Pages, because every dev needs a patient 
 <br/>
 
 <div align="center">
-
-## Contribution
-
-<hr/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=swuqqe&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true&custom_title=Yaroslav's%20Contribution%20Graph" width="100%" alt="contribution graph"/>
-
-</div>
