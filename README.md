@@ -44,7 +44,7 @@ I'm a full-stack developer and a Software Engineering student at SUTE (Kyiv). By
       </td>
       <td valign="middle">Interactive 8-bit portfolio of Yaroslav Marushchak, full-stack developer and founder of Ayform Studio.</td>
       <td rowspan="4" align="center" valign="middle">
-        <img src="laptop.png" alt="Laptop" width="300">
+        <img src="assets/laptop.png" alt="Laptop" width="300">
       </td>
     </tr>
     <tr>
