@@ -71,44 +71,44 @@ I'm a full-stack developer and a Software Engineering student at SUTE (Kyiv). By
 
 <br clear="both">
 
-<div data-importer="techs" align="center">
-  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=dotnet" height="40" alt="dot-net logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=supabase" height="40" alt="supabase logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=sqlite" height="40" alt="sqlite logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=figma" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bash" height="40" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=notion" height="40" alt="notion logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vercel" height="40" alt="vercel logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="linkedin logo"  />
+<div align="center">
+  <img src="https://cdn.simpleicons.org/csharp/111/fff" height="40" alt="C#"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/dotnet/111/fff" height="40" alt=".NET"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/javascript/111/fff" height="40" alt="JavaScript"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/html5/111/fff" height="40" alt="HTML5"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/css3/111/fff" height="40" alt="CSS3"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/react/111/fff" height="40" alt="React"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/tailwindcss/111/fff" height="40" alt="Tailwind CSS"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/mysql/111/fff" height="40" alt="MySQL"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/supabase/111/fff" height="40" alt="Supabase"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/sqlite/111/fff" height="40" alt="SQLite"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/figma/111/fff" height="40" alt="Figma"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/docker/111/fff" height="40" alt="Docker"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/gnubash/111/fff" height="40" alt="Bash"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/visualstudiocode/111/fff" height="40" alt="VS Code"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/notion/111/fff" height="40" alt="Notion"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/vercel/111/fff" height="40" alt="Vercel"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/git/111/fff" height="40" alt="Git"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/github/111/fff" height="40" alt="GitHub"/>
+  <img width="12"/>
+  <img src="https://cdn.simpleicons.org/linkedin/111/fff" height="40" alt="LinkedIn"/>
 </div>
 
 ## Connect
