@@ -12,8 +12,6 @@
 
 ## Know About Me
 
-<hr/>
-
 <table>
 <tr>
 <td width="30%" align="center">
@@ -32,8 +30,6 @@ I'm a full-stack developer and a Software Engineering student at SUTE (Kyiv). By
 <br/>
 
 <h2 align="center">Top Projects (built to avoid manual labor)</h2>
-
-<hr>
 
 <table>
   <tbody>
@@ -72,8 +68,6 @@ I'm a full-stack developer and a Software Engineering student at SUTE (Kyiv). By
 </table>
 
 ## Tech Stack
-
-<hr/>
 
 <br clear="both">
 
@@ -118,8 +112,6 @@ I'm a full-stack developer and a Software Engineering student at SUTE (Kyiv). By
 </div>
 
 ## Connect
-
-<hr/>
 
 <a href="https://github.com/swuqqe"><img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://t.me/yannxss"><img src="https://img.shields.io/badge/TELEGRAM-0d1117?style=for-the-badge&logo=telegram&logoColor=white"/></a>
